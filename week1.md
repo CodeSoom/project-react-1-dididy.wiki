@@ -1,21 +1,33 @@
 ### 200727
-다음 데일리 스크럼까지 내가 하기로  한 것은 무엇인가
-- 아이디어 기획
-현재 장애가 되고 있는 것(곤란하고 어려운 것)이 무엇인가
-- N/A
+What I need to do : 아이디어 기획
+Issue : N/A
 
 ### 2020728
-지난 데일리 스크럼부터 지금까지 내가 완수한 것은 무엇인가
-- 아이디어 기획
-다음 데일리 스크럼까지 내가 하기로  한 것은 무엇인가
-- 프로젝트 규칙 정하기
-현재 장애가 되고 있는 것(곤란하고 어려운 것)이 무엇인가
-- N/A
+What I did : 아이디어 기획
+What I need to do : 프로젝트 규칙 정하기
+Issue : N/A
 
 ### 2020729
-지난 데일리 스크럼부터 지금까지 내가 완수한 것은 무엇인가
-- 프로젝트 규칙 정하기
-다음 데일리 스크럼까지 내가 하기로  한 것은 무엇인가
-- backend frontend 구성 및 PR
-현재 장애가 되고 있는 것(곤란하고 어려운 것)이 무엇인가
-- N/A
+What I did : 프로젝트 규칙 정하기
+What I need to do : backend frontend 구성 및 PR
+Issue : N/A
+
+### 2020730
+What I did : 
+What I need to do : 
+Issue : 
+
+### 2020731
+What I did : 
+What I need to do : 
+Issue : 
+
+### 2020801
+What I did : 
+What I need to do : 
+Issue : 
+
+### 2020802
+What I did : 
+What I need to do : 
+Issue : 
