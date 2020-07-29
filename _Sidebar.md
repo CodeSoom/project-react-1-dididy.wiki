@@ -2,9 +2,9 @@
 - [작업관련 규칙](작업관련-규칙)
 ## 2. Feature List
 - [backlog](https://docs.google.com/spreadsheets/d/1TfKpYk_k9cbGW7E_2wsl9niQFMgingPHzyYeC4GnEFw/edit?usp=sharing)
-## 3. 스크럼
+## 3. Scrum
 - [week1](week1)
-## 3. 스프린트
+## 3. Sprint
 - [week1](https://github.com/CodeSoom/project-react-1-dididy/projects/1)
 - [week2](https://github.com/CodeSoom/project-react-1-dididy/projects/2)
 - [week3](https://github.com/CodeSoom/project-react-1-dididy/projects/3)
