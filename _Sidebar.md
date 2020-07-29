@@ -1,5 +1,5 @@
 ## 1. Rules
-[작업관련 규칙](작업관련-규칙)
+- [작업관련 규칙](작업관련-규칙)
 ## 2. Feature List
 - [backlog](https://docs.google.com/spreadsheets/d/1TfKpYk_k9cbGW7E_2wsl9niQFMgingPHzyYeC4GnEFw/edit?usp=sharing)
 ## 3. 스크럼
