@@ -13,8 +13,8 @@
 - Issue : N/A
 
 ### 2020730
-- What I did : 
-- What I need to do : 
+- What I did : backend frontend 구성 및 PR
+- What I need to do : gitaction, docker 적용, 핵심 페이지 레이아웃
 - Issue : 
 
 ### 2020731
