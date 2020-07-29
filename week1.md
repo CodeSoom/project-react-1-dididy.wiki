@@ -1,33 +1,33 @@
 ### 200727
-What I need to do : 아이디어 기획
-Issue : N/A
+- What I need to do : 아이디어 기획
+- Issue : N/A
 
 ### 2020728
-What I did : 아이디어 기획
-What I need to do : 프로젝트 규칙 정하기
-Issue : N/A
+- What I did : 아이디어 기획
+- What I need to do : 프로젝트 규칙 정하기
+- Issue : N/A
 
 ### 2020729
-What I did : 프로젝트 규칙 정하기
-What I need to do : backend frontend 구성 및 PR
-Issue : N/A
+- What I did : 프로젝트 규칙 정하기
+- What I need to do : backend frontend 구성 및 PR
+- Issue : N/A
 
 ### 2020730
-What I did : 
-What I need to do : 
-Issue : 
+- What I did : 
+- What I need to do : 
+- Issue : 
 
 ### 2020731
-What I did : 
-What I need to do : 
-Issue : 
+- What I did : 
+- What I need to do : 
+- Issue : 
 
 ### 2020801
-What I did : 
-What I need to do : 
-Issue : 
+- What I did : 
+- What I need to do : 
+- Issue : 
 
 ### 2020802
-What I did : 
-What I need to do : 
-Issue : 
+- What I did : 
+- What I need to do : 
+- Issue : 
